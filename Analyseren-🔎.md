@@ -16,4 +16,38 @@ User interface (UI) events verwijzen naar gebeurtenissen die plaatsvinden als re
 ### 4. Key event:
 **Beschrijving:** Een key event wordt geactiveerd wanneer de gebruiker een toets op het toetsenbord indrukt. Dit is handig voor het detecteren van specifieke keystrokes.
 
+## Inleiding tot keyboard events
+Er zijn 3 belangrijke keyboard events waar ik me op ga richten: `keydown`, `keypress` en `keyup`.
+* `Keydown` wordt geactiveerd wanneer je een toets op het toetsenbord indrukt.
+* `keyup` wordt geactiveerd wanneer je een eerder ingedrukte toets loslaat.
+* `Keypress` lijkt op keydown, maat wordt alleen geactiveerd wanneer je een karaktertoets (letter, nummer etc.) indrukt.
+
+### Gebruik van de events
+Om naar deze events te luisteren gebruik je, `addEventlistener` op het element dat de event zal verwerken. Voorbeeld:
+
+```JavaScript
+document.addEventlistener('keydown', VbkeyDown, false);
+document.addEventListener("keypress", VbKeyPress, false);
+document.addEventListener("keyup", VbKeyUp, false);
+
+function VbKeyDown(event) {
+// wordt opgeroepen wanneer je een toets indrukt
+}
+function VbKeyPress(event) {
+  // wordt aangeroepen wanneer je een karaktertoets indrukt
+}
+
+function VbKeyUp(event) {
+  // wordt aangeroepen wanneer je een toets loslaat
+}
+```
+Wanneer een van deze functies wordt aangeroepen, krijg je een speciaal object genaamd `event`. Dit object bevat informatie over wat er is gebeurd. Dit `event` object heeft belangrijke eigenschappen:
+* `keyCode:` Het nummer dat elke toets op het toetsenboord vertegenwoordigd
+* `charCode:` Het ASCII nummer van het karakter dat wordt weergegeven door de toets (alleen beschikbaar bij `keypress`).
+* `crtlKey, altKey, shiftKey:` Ze vertellen je of de Ctrl, Alt, of Shift toetsen zijn ingedrukt.
+* `metaKey:` Vertelt je of de Meta-toets is ingedrukt (windows toets)
+
+
+
+> Dit gaat allemaal terug naar de gebruiksbehoeftes. Het is super belangrijk om tijdens het bouwen van je applicatie rekening te houden met de uiteindelijke behoeftes van de gebruiker. Je analyseert hoe gebruikers waarschijnlijk met de website zullen interacteren. Ook richt je je op het creëren van een gebruiksvriendelijke ervaring. Dit kan betekenen dat je de meest voorkomende taken vereenvoudigt of snelkoppelingen toevoegt om de navigatie te versnellen. Daarbij is de toegankelijkheid van je website van cruciaal belang. De interacties moeten toegankelijk zijn voor alle gebruikers, rekeninghoudend met de mensen die het web anders ervaren. Dit legt een goede basis voor het ontwerpen en bouwen van effectieve gebruiksinteracties op je website.
 
