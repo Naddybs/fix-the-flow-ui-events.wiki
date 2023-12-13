@@ -33,7 +33,7 @@ function checkKeyPress(event) {
     colorchange();
   }
 }
-
+```
 **Uitwerking:**
 * Css: De eerste knop heeft 2 stijlen. De initiele stijl stelt de tekstkleur in op een custom property. En de tweede stijl met de class 'color' wijzigt de achtergrond kleur in roze.
 * JavaScript: De JS code selecteert de knop en voegt vervolgens eventlisteners toe voor zowel de klik als de keyboard event. De 'colorchange' functie wordt geactiveerd bij een klik en voegt de 'color' class aan de knop toe. De 'checkKeyPress' functie controleert of de spatiebalk is ingedrukt en roept verviolgens de 'colorchange' functie op.
