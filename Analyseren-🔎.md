@@ -47,6 +47,33 @@ Wanneer een van deze functies wordt aangeroepen, krijg je een speciaal object ge
 * `crtlKey, altKey, shiftKey:` Ze vertellen je of de Ctrl, Alt, of Shift toetsen zijn ingedrukt.
 * `metaKey:` Vertelt je of de Meta-toets is ingedrukt (windows toets)
 
+## Mouse event
+Mouse events stellen ons in staat om te reageren op verschillende reacties met de muis, zoals klikken, dubbelklikken en meer. Hier een voorbeeld van hoe je moude events kunts gebruiken met javaScript.
+
+1. Eerst selecteer je het element waarop we de muisinteractie willen toepassen.
+
+```JavaScript
+let element = document.querySelector('#element);
+```
+
+2. Vervolgens voeg je een eventListener toe voor de mouse event. Je koppelt met de `addEventListener` een specifieke functie aan het 'click' mouse event van het geselecteerde element.
+
+```JavaScript
+element.addEventListener('click', ClickEvent);
+```
+
+3. Defenieer de functie voor het mouse event. In de functie 'ClickEvent' defenieer je de acties die moeten worden uitgevoerd wanneer het 'click' event plaatsvindt. In dit voorbeeld verandert het achtegrond kleur van het element naar roze.
+
+```JavaScript
+function ClickEvent(event) {
+  element.style.backgroundColor = 'pink';
+}
+```
+
+Er zijn andere mouse events zoals;
+* `mousedown:` Geactiveerd wanneer de muisknop wordt ingedrukt.
+*  `mouseup:` Geactiveerd wanneer de muisknop wordt losgelaten.
+*  `mousemove:` Geactiveerd wanneer de muis beweegt.
 
 
 > Dit gaat allemaal terug naar de gebruiksbehoeftes. Het is super belangrijk om tijdens het bouwen van je applicatie rekening te houden met de uiteindelijke behoeftes van de gebruiker. Je analyseert hoe gebruikers waarschijnlijk met de website zullen interacteren. Ook richt je je op het creëren van een gebruiksvriendelijke ervaring. Dit kan betekenen dat je de meest voorkomende taken vereenvoudigt of snelkoppelingen toevoegt om de navigatie te versnellen. Daarbij is de toegankelijkheid van je website van cruciaal belang. De interacties moeten toegankelijk zijn voor alle gebruikers, rekeninghoudend met de mensen die het web anders ervaren. Dit legt een goede basis voor het ontwerpen en bouwen van effectieve gebruiksinteracties op je website.
