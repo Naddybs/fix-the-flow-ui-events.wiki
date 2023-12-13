@@ -75,7 +75,7 @@ Er zijn andere mouse events zoals;
 *  `mouseup:` Geactiveerd wanneer de muisknop wordt losgelaten.
 *  `mousemove:` Geactiveerd wanneer de muis beweegt.
 
-`Event objects in a nutshell`
+### Event objects in a nutshell
 Bij het werken met events in JS, is het event object als het ware een soort container met informatie over de gebeurtenis (event) die plaatsvindt, zoals een muisklik of keystroke.
 
 In het geval van mouse events (zoals een klik), zou het event object bijvoorbeeld informatie bevatten over waar op de pagina de klik plaatsvond (coördinaten), welke muisknop werd gebruikt, en meer.
@@ -85,7 +85,7 @@ In het geval van toetsenbord events, zou het event object informatie bevatten ov
 Het is dus een handige manier voor JS om je te vertellen wat er precies gebeurd tijdens een interactie, zodat je je code makkelijker kunt beheren en aanpassen.
 
 
-
+_Aandachtspunten_
 > Dit gaat allemaal terug naar de gebruiksbehoeftes. Het is super belangrijk om tijdens het bouwen van je applicatie rekening te houden met de uiteindelijke behoeftes van de gebruiker. Je analyseert hoe gebruikers waarschijnlijk met de website zullen interacteren. Ook richt je je op het creëren van een gebruiksvriendelijke ervaring. Dit kan betekenen dat je de meest voorkomende taken vereenvoudigt of snelkoppelingen toevoegt om de navigatie te versnellen. Daarbij is de toegankelijkheid van je website van cruciaal belang. De interacties moeten toegankelijk zijn voor alle gebruikers, rekeninghoudend met de mensen die het web anders ervaren. Dit legt een goede basis voor het ontwerpen en bouwen van effectieve gebruiksinteracties op je website.
 
 
