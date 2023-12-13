@@ -10,7 +10,10 @@ User interface (UI) events verwijzen naar gebeurtenissen die plaatsvinden als re
 ### 2. Hover event
 **Beschrijving:** Een hover event vindt plaats wanneer de gebruiker met de muis over een element beweegt. Dit gebruik je voor interactieve effecten zoals het tonen van extra informtaie. Als voorbeeld het veranderen van de kleur van een knop als je eroverheen hovert.
 
-### 3. Key event:
+### 3. Mouse event
+**Beschrijving:** Een mouse event wordt geactiveerd door de bewegingen en acties van de muis. Het wordt gebruikt om muis activiteiten vast te leggen zoals, klikken bewegen en scrollen.
+
+### 4. Key event:
 **Beschrijving:** Een key event wordt geactiveerd wanneer de gebruiker een toets op het toetsenbord indrukt. Dit is handig voor het detecteren van specifieke keystrokes.
 
 
